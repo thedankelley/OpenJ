@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "id": "org.openj.original",
+  "title": "OpenJ Original Sampler",
+  "author": "OpenJ",
+  "description": "Sixty original general-knowledge clues and a final.",
+  "language": "en-US",
+  "license": "CC0-1.0",
+  "source_url": null,
+  "episodes": [
+    "episodes/episode_0001.json"
+  ]
+}

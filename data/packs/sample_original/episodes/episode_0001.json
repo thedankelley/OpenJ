@@ -1,0 +1,578 @@
+{
+  "id": "sample-001",
+  "title": "A Little of Everything",
+  "rounds": [
+    {
+      "id": "round1",
+      "type": "standard",
+      "categories": [
+        {
+          "id": "r0c0",
+          "name": "SPACE",
+          "clues": [
+            {
+              "id": "r0c0q0",
+              "value": 200,
+              "clue": "The planet nicknamed the Red Planet.",
+              "canonical_answer": "Mars",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c0q1",
+              "value": 400,
+              "clue": "The star at the center of our solar system.",
+              "canonical_answer": "Sun",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c0q2",
+              "value": 600,
+              "clue": "Earth has one natural satellite, named this.",
+              "canonical_answer": "Moon",
+              "accepted_variants": [],
+              "daily_double": true
+            },
+            {
+              "id": "r0c0q3",
+              "value": 800,
+              "clue": "This planet is famous for its large visible rings.",
+              "canonical_answer": "Saturn",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c0q4",
+              "value": 1000,
+              "clue": "The galaxy containing our solar system.",
+              "canonical_answer": "Milky Way",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r0c1",
+          "name": "NUMBERS",
+          "clues": [
+            {
+              "id": "r0c1q0",
+              "value": 200,
+              "clue": "The sum of two and three.",
+              "canonical_answer": "5",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c1q1",
+              "value": 400,
+              "clue": "A triangle has this many sides.",
+              "canonical_answer": "3",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c1q2",
+              "value": 600,
+              "clue": "The square of four.",
+              "canonical_answer": "16",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c1q3",
+              "value": 800,
+              "clue": "The number of minutes in an hour.",
+              "canonical_answer": "60",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c1q4",
+              "value": 1000,
+              "clue": "The only even prime number.",
+              "canonical_answer": "2",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r0c2",
+          "name": "NATURE",
+          "clues": [
+            {
+              "id": "r0c2q0",
+              "value": 200,
+              "clue": "This insect makes honey.",
+              "canonical_answer": "Bee",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c2q1",
+              "value": 400,
+              "clue": "This tall animal has an exceptionally long neck.",
+              "canonical_answer": "Giraffe",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c2q2",
+              "value": 600,
+              "clue": "This process lets plants use sunlight to make sugars.",
+              "canonical_answer": "Photosynthesis",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c2q3",
+              "value": 800,
+              "clue": "This ocean is the largest on Earth.",
+              "canonical_answer": "Pacific",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c2q4",
+              "value": 1000,
+              "clue": "This hard outer covering protects a turtle.",
+              "canonical_answer": "Shell",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r0c3",
+          "name": "WORDS",
+          "clues": [
+            {
+              "id": "r0c3q0",
+              "value": 200,
+              "clue": "The opposite of hot.",
+              "canonical_answer": "Cold",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c3q1",
+              "value": 400,
+              "clue": "A word with the same meaning as another is called this.",
+              "canonical_answer": "Synonym",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c3q2",
+              "value": 600,
+              "clue": "A noun that names a person, place, or thing specifically is this kind of noun.",
+              "canonical_answer": "Proper noun",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c3q3",
+              "value": 800,
+              "clue": "This punctuation mark ends a direct question.",
+              "canonical_answer": "Question mark",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c3q4",
+              "value": 1000,
+              "clue": "A word that reads the same backward, like level.",
+              "canonical_answer": "Palindrome",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r0c4",
+          "name": "KITCHEN",
+          "clues": [
+            {
+              "id": "r0c4q0",
+              "value": 200,
+              "clue": "Water freezes at this Celsius temperature.",
+              "canonical_answer": "0",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c4q1",
+              "value": 400,
+              "clue": "This grain is the main ingredient in traditional risotto.",
+              "canonical_answer": "Rice",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c4q2",
+              "value": 600,
+              "clue": "This yellow citrus fruit is often squeezed into lemonade.",
+              "canonical_answer": "Lemon",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c4q3",
+              "value": 800,
+              "clue": "Bread dough rises with the help of this fungus.",
+              "canonical_answer": "Yeast",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c4q4",
+              "value": 1000,
+              "clue": "This tool drains pasta through many small holes.",
+              "canonical_answer": "Colander",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r0c5",
+          "name": "SHAPES",
+          "clues": [
+            {
+              "id": "r0c5q0",
+              "value": 200,
+              "clue": "A round planar shape with all edge points equidistant from its center.",
+              "canonical_answer": "Circle",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c5q1",
+              "value": 400,
+              "clue": "A solid with six equal square faces.",
+              "canonical_answer": "Cube",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c5q2",
+              "value": 600,
+              "clue": "A polygon with eight sides.",
+              "canonical_answer": "Octagon",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c5q3",
+              "value": 800,
+              "clue": "A line from the center of a circle to its edge.",
+              "canonical_answer": "Radius",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r0c5q4",
+              "value": 1000,
+              "clue": "Two lines in a plane that never meet are this.",
+              "canonical_answer": "Parallel",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "round2",
+      "type": "standard",
+      "categories": [
+        {
+          "id": "r1c0",
+          "name": "EARTH",
+          "clues": [
+            {
+              "id": "r1c0q0",
+              "value": 400,
+              "clue": "The continent containing Kenya.",
+              "canonical_answer": "Africa",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c0q1",
+              "value": 800,
+              "clue": "The imaginary line at zero degrees latitude.",
+              "canonical_answer": "Equator",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c0q2",
+              "value": 1200,
+              "clue": "This molten rock is called lava after it reaches the surface.",
+              "canonical_answer": "Magma",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c0q3",
+              "value": 1600,
+              "clue": "A scientist who studies weather.",
+              "canonical_answer": "Meteorologist",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c0q4",
+              "value": 2000,
+              "clue": "The process of liquid water becoming water vapor.",
+              "canonical_answer": "Evaporation",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r1c1",
+          "name": "TOOLS",
+          "clues": [
+            {
+              "id": "r1c1q0",
+              "value": 400,
+              "clue": "This tool drives nails.",
+              "canonical_answer": "Hammer",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c1q1",
+              "value": 800,
+              "clue": "This tool measures temperature.",
+              "canonical_answer": "Thermometer",
+              "accepted_variants": [],
+              "daily_double": true
+            },
+            {
+              "id": "r1c1q2",
+              "value": 1200,
+              "clue": "This optical instrument magnifies tiny objects.",
+              "canonical_answer": "Microscope",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c1q3",
+              "value": 1600,
+              "clue": "This tool indicates magnetic north.",
+              "canonical_answer": "Compass",
+              "accepted_variants": [],
+              "daily_double": true
+            },
+            {
+              "id": "r1c1q4",
+              "value": 2000,
+              "clue": "This device measures atmospheric pressure.",
+              "canonical_answer": "Barometer",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r1c2",
+          "name": "MUSIC",
+          "clues": [
+            {
+              "id": "r1c2q0",
+              "value": 400,
+              "clue": "A standard violin has this many strings.",
+              "canonical_answer": "4",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c2q1",
+              "value": 800,
+              "clue": "The speed of a piece of music.",
+              "canonical_answer": "Tempo",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c2q2",
+              "value": 1200,
+              "clue": "A group of singers performing together.",
+              "canonical_answer": "Choir",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c2q3",
+              "value": 1600,
+              "clue": "A keyboard instrument whose hammers strike strings.",
+              "canonical_answer": "Piano",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c2q4",
+              "value": 2000,
+              "clue": "The symbol indicating silence for a duration.",
+              "canonical_answer": "Rest",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r1c3",
+          "name": "COMPUTING",
+          "clues": [
+            {
+              "id": "r1c3q0",
+              "value": 400,
+              "clue": "A binary digit is known by this short name.",
+              "canonical_answer": "Bit",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c3q1",
+              "value": 800,
+              "clue": "Eight bits form this unit.",
+              "canonical_answer": "Byte",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c3q2",
+              "value": 1200,
+              "clue": "The CPU abbreviation ends with this word.",
+              "canonical_answer": "Unit",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c3q3",
+              "value": 1600,
+              "clue": "This data structure follows first in, first out.",
+              "canonical_answer": "Queue",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c3q4",
+              "value": 2000,
+              "clue": "This search repeatedly halves a sorted search space.",
+              "canonical_answer": "Binary search",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r1c4",
+          "name": "MATERIALS",
+          "clues": [
+            {
+              "id": "r1c4q0",
+              "value": 400,
+              "clue": "This metal has the chemical symbol Fe.",
+              "canonical_answer": "Iron",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c4q1",
+              "value": 800,
+              "clue": "This transparent material is often made from silica sand.",
+              "canonical_answer": "Glass",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c4q2",
+              "value": 1200,
+              "clue": "This natural fiber comes from sheep.",
+              "canonical_answer": "Wool",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c4q3",
+              "value": 1600,
+              "clue": "This metal has the chemical symbol Cu.",
+              "canonical_answer": "Copper",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c4q4",
+              "value": 2000,
+              "clue": "This form of carbon is used in pencil cores.",
+              "canonical_answer": "Graphite",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        },
+        {
+          "id": "r1c5",
+          "name": "MOVEMENT",
+          "clues": [
+            {
+              "id": "r1c5q0",
+              "value": 400,
+              "clue": "The force that pulls objects toward Earth.",
+              "canonical_answer": "Gravity",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c5q1",
+              "value": 800,
+              "clue": "Distance divided by time gives this quantity.",
+              "canonical_answer": "Speed",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c5q2",
+              "value": 1200,
+              "clue": "The SI unit of force.",
+              "canonical_answer": "Newton",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c5q3",
+              "value": 1600,
+              "clue": "Resistance between two surfaces rubbing together.",
+              "canonical_answer": "Friction",
+              "accepted_variants": [],
+              "daily_double": false
+            },
+            {
+              "id": "r1c5q4",
+              "value": 2000,
+              "clue": "The tendency to resist a change in motion.",
+              "canonical_answer": "Inertia",
+              "accepted_variants": [],
+              "daily_double": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "category": "MEASUREMENT",
+    "clue": "This SI base unit measures thermodynamic temperature.",
+    "canonical_answer": "Kelvin",
+    "accepted_variants": [
+      "kelvins"
+    ]
+  }
+}
